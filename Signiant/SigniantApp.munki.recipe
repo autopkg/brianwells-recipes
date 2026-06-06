@@ -33,7 +33,7 @@
 		</dict>
 	</dict>
 	<key>MinimumVersion</key>
-	<string>0.6.1</string>
+	<string>2.0.1</string>
 	<key>ParentRecipe</key>
 	<string>com.github.brianwells.pkg.SigniantApp</string>
 	<key>Process</key>

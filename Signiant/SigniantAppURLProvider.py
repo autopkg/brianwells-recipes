@@ -20,9 +20,9 @@
 
 from __future__ import absolute_import
 
-from distutils.version import LooseVersion
 from xml.etree import ElementTree
 
+from autopkglib import APLooseVersion as LooseVersion
 from autopkglib import Processor, ProcessorError, URLGetter
 
 UPDATE_XML_URL = "https://updates.signiant.com/signiant_app/signiant-app-info-mac.xml"
